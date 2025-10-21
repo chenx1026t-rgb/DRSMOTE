@@ -1,4 +1,4 @@
-function MacF1=DRSMOTE(train_X,train_Y,test_X,test_Y,classifier)
+function [MacF1, MicF1]=DRSMOTE(train_X,train_Y,test_X,test_Y,classifier)
 k=5; %the number of nearest neighbors
 parameter=0.8;
 
